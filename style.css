@@ -1,0 +1,17 @@
+body{
+    background-color: #587291;
+    text-align: center;
+}
+main{
+    background-color: #ebebee ;
+    width: 50%;
+    height: 80vh;
+    margin: auto;
+    border-radius: 3%;
+    padding: 2%;
+    margin-top: 2%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#ft{
+    margin-top: 5%;
+}
